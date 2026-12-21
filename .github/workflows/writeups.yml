@@ -1,0 +1,33 @@
+name: Update latest write-ups
+
+on:
+  schedule:
+    - cron: "17 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Fetch write-ups
+        run: git clone --depth 1 https://github.com/theOnlyErroX-404/cve-writeups.git /tmp/cve-writeups
+
+      - name: Refresh README
+        run: python3 .github/scripts/update_writeups.py /tmp/cve-writeups
+
+      - name: Commit if changed
+        run: |
+          if git diff --quiet README.md; then
+            echo "No change"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git commit -m "Update latest write-ups"
+          git push
