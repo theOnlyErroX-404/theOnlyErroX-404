@@ -3,7 +3,11 @@
   <img src="assets/banner-light.png" width="100%" alt="HELLO. NICE TO MEET YOU">
 </picture>
 
+<p align="center"><img src="assets/pacman.gif" alt="Pac-Man eating dots"></p>
+
 ### Hey!
+
+<img src="assets/tech-stack.gif" align="right" width="200" alt="Animated laptop surrounded by code tags">
 
 I'm **Abdullah**, a cybersecurity graduate from EJUST.
 
@@ -44,6 +48,8 @@ I've published **<!--count-->43<!--/count-->** write-ups on new CVEs and extorti
 <!--writeups:end-->
 
 <sub>This list and the count update every day from the write-ups repo.</sub>
+
+<p align="center"><img src="assets/danger.gif" width="200" alt="alias cd='sudo rm -rf / --no-preserve-root' meme"></p>
 
 ---
 
