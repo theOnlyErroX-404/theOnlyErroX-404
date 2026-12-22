@@ -3,6 +3,12 @@ name: Update latest write-ups
 on:
   schedule:
     - cron: "23 * * * *"
+  # GitHub often starts scheduled runs hours late or skips them. The snake
+  # workflow runs on every push and once a day, so follow it as well.
+  workflow_run:
+    workflows: ["Generate contribution snake"]
+    types: [completed]
+    branches: [main]
   workflow_dispatch:
 
 permissions:
