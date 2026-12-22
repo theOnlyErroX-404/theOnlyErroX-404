@@ -3,8 +3,6 @@
   <img src="assets/banner-light.png" width="100%" alt="HELLO. NICE TO MEET YOU">
 </picture>
 
-<p align="center"><img src="assets/pacman.gif" alt="Pac-Man eating dots"></p>
-
 ### Hey!
 
 <img src="assets/tech-stack.gif" align="right" width="200" alt="Animated laptop surrounded by code tags">
