@@ -45,7 +45,7 @@ I've published **<!--count-->43<!--/count-->** write-ups on new CVEs and extorti
 | [New group HBHC lists VAST Data](https://theonlyerrox-404.github.io/cve-writeups/2026/handsome-boy-hacking-club-vast-data/) | 18 Dec 2026 |
 <!--writeups:end-->
 
-<sub>This list and the count update every day from the write-ups repo.</sub>
+<sub>This list and the count update about every hour from the write-ups repo. <a href="https://theonlyerrox-404.github.io/cve-writeups/all/">See all write-ups</a></sub>
 
 <p align="center"><img src="assets/danger.gif" width="200" alt="alias cd='sudo rm -rf / --no-preserve-root' meme"></p>
 
