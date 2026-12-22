@@ -66,4 +66,17 @@ platform  DeltaTI, self-hosted
 
 ---
 
+<a href="https://theonlyerrox-404.github.io/cve-writeups/all/">
+<picture>
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/closing-phone-still-dark.svg">
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="assets/closing-phone-still-light.svg">
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/closing-still-dark.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/closing-still-light.svg">
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/closing-phone-dark.svg">
+  <source media="(max-width: 600px)" srcset="assets/closing-phone-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/closing-dark.svg">
+  <img src="assets/closing-light.svg" width="100%" alt="A cube opens into the four parts every write-up has: attack chain, detection, what to do and risk decision.">
+</picture>
+</a>
+
 <p align="right"><b>~</b> <a href="https://theonlyerrox-404.github.io/cve-writeups/"><i>theonlyerrox-404.github.io/cve-writeups</i></a></p>
