@@ -1,39 +1,51 @@
+<a href="https://theonlyerrox-404.github.io/cve-writeups/">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
-  <img src="assets/banner-light.png" width="100%" alt="HELLO. NICE TO MEET YOU">
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/scene-phone-still-dark.svg">
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="assets/scene-phone-still-light.svg">
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/scene-still-dark.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/scene-still-light.svg">
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/scene-phone-dark.svg">
+  <source media="(max-width: 600px)" srcset="assets/scene-phone-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/scene-dark.svg">
+  <img src="assets/scene-light.svg" width="100%" alt="Animated 3D cubes: scattered signals become a technique matrix, then a risk matrix, then a tick for the decision.">
 </picture>
+</a>
 
-### Hey!
+### Hey, I'm Abdullah
 
-<img src="assets/tech-stack.gif" align="right" width="200" alt="Animated laptop surrounded by code tags">
+I'm a cybersecurity graduate from EJUST. I work on threat intelligence, and I'm moving into governance, risk and compliance.
 
-I'm **Abdullah**, a cybersecurity graduate from EJUST.
+The scene above is the work I care about: take a lot of noise, find the few threats that matter, and turn them into a risk decision someone can act on.
 
-I work on threat intelligence, and I'm moving into governance, risk and compliance.
-
-```console
-abdullah@arch:~$ cat focus.conf
-grc          ISO/IEC 27001:2022, NIST CSF 2.0, threat-informed risk
-cti          MITRE ATT&CK mapping, IOC triage, OSINT
-detection    Sigma and YARA, turning intel into detections
-platform     DeltaTI, a self-hosted threat intelligence platform
+```text
+grc       ISO 27001, NIST CSF 2.0
+cti       ATT&CK, IOC triage, OSINT
+detect    Sigma, YARA
+platform  DeltaTI, self-hosted
 ```
-
-#### Stats
-
-I've published **<!--count-->49<!--/count-->** write-ups on new CVEs and extortion claims since December 2026, co-authored **1** IEEE paper, and released **1** guide on turning threat intelligence into risk decisions.
 
 #### What am I working on?
 
-| **Category** | **Description** |
+| | |
 |---|---|
 | **Writing** | [CVE write-ups](https://theonlyerrox-404.github.io/cve-writeups/): root cause, attack chain, detection and fix for new CVEs and ransomware claims. |
 | **Building** | **DeltaTI**: a self-hosted threat intelligence platform with STIX 2.1, TAXII 2.1 and 15+ OSINT feeds. |
+| **Practicing** | [ISO/IEC 27001:2022](https://github.com/theOnlyErroX-404/GRC): a practice ISMS for a fictional company. |
 | **Publishing** | *From Threat Intelligence to Cyber Risk Decisions* (Ed. 1.1): from CTI to ATT&CK, risk scenarios and ISO 27001 and NIST CSF controls. |
 | **Researching** | Co-author of an IEEE 3SCEA 2026 paper on DeltaTI. *DELTA-AI*, on ML threat classification, is a manuscript in preparation. |
-| **Practicing** | ISO/IEC 27001:2022, by running a practice ISMS for a fictional company. |
 
 #### Latest write-ups
+
+**<!--count-->49<!--/count-->** published since December 2026. One cube is one write-up.
+
+<a href="https://theonlyerrox-404.github.io/cve-writeups/all/">
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/skyline-phone-dark.svg">
+  <source media="(max-width: 600px)" srcset="assets/skyline-phone-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/skyline-dark.svg">
+  <img src="assets/skyline-light.svg" width="100%" alt="Write-ups per day as stacks of cubes. Solid cubes are CVEs, light cubes are extortion claims and other cases.">
+</picture>
+</a>
 
 <!--writeups:start-->
 | **Write-up** | **Published** |
@@ -50,9 +62,7 @@ I've published **<!--count-->49<!--/count-->** write-ups on new CVEs and extorti
 | [2027 Dataleaks lists law firms Chiomenti and Knights](https://theonlyerrox-404.github.io/cve-writeups/2026/2027-dataleaks-chiomenti-knights/) | 18 Dec 2026 |
 <!--writeups:end-->
 
-<sub>This list and the count update about every hour from the write-ups repo. <a href="https://theonlyerrox-404.github.io/cve-writeups/all/">See all write-ups</a></sub>
-
-<p align="center"><img src="assets/danger.gif" width="200" alt="alias cd='sudo rm -rf / --no-preserve-root' meme"></p>
+<sub>The count, the cubes and this list update about every hour from the write-ups repo. <a href="https://theonlyerrox-404.github.io/cve-writeups/all/">See all write-ups</a></sub>
 
 ---
 
