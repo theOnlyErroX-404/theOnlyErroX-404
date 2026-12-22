@@ -62,7 +62,7 @@ platform  DeltaTI, self-hosted
 | [2027 Dataleaks lists law firms Chiomenti and Knights](https://theonlyerrox-404.github.io/cve-writeups/2026/2027-dataleaks-chiomenti-knights/) | 18 Dec 2026 |
 <!--writeups:end-->
 
-<sub>The count, the cubes and this list update about every hour from the write-ups repo. <a href="https://theonlyerrox-404.github.io/cve-writeups/all/">See all write-ups</a></sub>
+<sub>The count, the cubes and this list update automatically from the write-ups repo. <a href="https://theonlyerrox-404.github.io/cve-writeups/all/">See all write-ups</a></sub>
 
 ---
 
