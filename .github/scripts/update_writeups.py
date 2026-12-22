@@ -10,7 +10,8 @@ import sys
 from datetime import date
 
 SITE = "https://theonlyerrox-404.github.io/cve-writeups"
-LATEST = 5
+LATEST = 10
+CVE = re.compile(r"^CVE-\d{4}-\d{4,}$", re.I)
 
 def meta(text):
     m = re.search(r"<!--\s*meta(.*?)-->", text, re.S)
@@ -36,11 +37,15 @@ def main():
         if not pub:
             continue
         slug, year = f.parent.name, f.parent.parent.name
-        items.append((pub, slug, year, title(slug, m)))
-    items.sort(key=lambda x: (x[0], x[1]), reverse=True)
+        sort_id = slug if CVE.match(slug) else m.get("id", slug)
+        items.append((pub, slug, year, title(slug, m), sort_id))
+    # Same order as the site: newest first, then id descending, then folder.
+    items.sort(key=lambda x: f"{x[2]}/{x[1]}")
+    items.sort(key=lambda x: x[4], reverse=True)
+    items.sort(key=lambda x: x[0], reverse=True)
 
     rows = ["| **Write-up** | **Published** |", "|---|---|"]
-    for pub, slug, year, t in items[:LATEST]:
+    for pub, slug, year, t, _ in items[:LATEST]:
         d = date.fromisoformat(pub)
         t = t.replace("|", "\\|")
         rows.append(f"| [{t}]({SITE}/{year}/{slug}/) | {d.day} {d:%b %Y} |")
