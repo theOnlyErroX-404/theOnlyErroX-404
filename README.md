@@ -36,7 +36,7 @@ platform  DeltaTI, self-hosted
 
 #### Latest write-ups
 
-**<!--count-->56<!--/count-->** published since December 2026. One cube is one write-up.
+**<!--count-->58<!--/count-->** published since December 2026. One cube is one write-up.
 
 <a href="https://theonlyerrox-404.github.io/cve-writeups/all/">
 <picture>
@@ -50,6 +50,8 @@ platform  DeltaTI, self-hosted
 <!--writeups:start-->
 | **Write-up** | **Published** |
 |---|---|
+| [Falcon lists Swiss staffing company Adecco Group with a 26 December deadline and no data described](https://theonlyerrox-404.github.io/cve-writeups/2026/falcon-adecco-group/) | 23 Dec 2026 |
+| [Brain Cipher lists DC Water and claims 616 GB incl. network maps and passwords](https://theonlyerrox-404.github.io/cve-writeups/2026/brain-cipher-dc-water/) | 22 Dec 2026 |
 | [Redwire lists US law firm Crowell & Moring and claims nearly 100,000 insurance dispute records](https://theonlyerrox-404.github.io/cve-writeups/2026/redwire-crowell-moring/) | 22 Dec 2026 |
 | [Redwire lists a UAE healthcare provider and claims 112 GB of website and enquiry data](https://theonlyerrox-404.github.io/cve-writeups/2026/redwire-uae-healthcare/) | 22 Dec 2026 |
 | [Spirals lists MediCard, a Philippine HMO owned by AIA, with a 28 December deadline](https://theonlyerrox-404.github.io/cve-writeups/2026/spirals-medicard/) | 22 Dec 2026 |
@@ -58,8 +60,6 @@ platform  DeltaTI, self-hosted
 | [CVE-2026-142621: Grafana](https://theonlyerrox-404.github.io/cve-writeups/2026/CVE-2026-142621/) | 22 Dec 2026 |
 | [CVE-2026-135115: Samba](https://theonlyerrox-404.github.io/cve-writeups/2026/CVE-2026-135115/) | 22 Dec 2026 |
 | [Rhysida lists California tribal casino Running Creek and claims 1.2 TB incl. player IDs and tax forms](https://theonlyerrox-404.github.io/cve-writeups/2026/rhysida-running-creek-casino/) | 21 Dec 2026 |
-| [Spacebears lists Boskalis and says the data came from a UK engineering supplier](https://theonlyerrox-404.github.io/cve-writeups/2026/spacebears-boskalis-supplier/) | 21 Dec 2026 |
-| [CVE-2026-145459: Apple iOS and iPadOS](https://theonlyerrox-404.github.io/cve-writeups/2026/CVE-2026-145459/) | 21 Dec 2026 |
 <!--writeups:end-->
 
 <sub>The count, the cubes and this list update automatically from the write-ups repo. <a href="https://theonlyerrox-404.github.io/cve-writeups/all/">See all write-ups</a></sub>
