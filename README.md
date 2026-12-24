@@ -36,7 +36,7 @@ platform  DeltaTI, self-hosted
 
 #### Latest write-ups
 
-**<!--count-->58<!--/count-->** published since December 2026. One cube is one write-up.
+**<!--count-->61<!--/count-->** published since December 2026. One cube is one write-up.
 
 <a href="https://theonlyerrox-404.github.io/cve-writeups/all/">
 <picture>
@@ -50,16 +50,16 @@ platform  DeltaTI, self-hosted
 <!--writeups:start-->
 | **Write-up** | **Published** |
 |---|---|
+| [CVE-2026-159194: Forgejo](https://theonlyerrox-404.github.io/cve-writeups/2026/CVE-2026-159194/) | 24 Dec 2026 |
 | [Falcon lists Swiss staffing company Adecco Group with a 26 December deadline and no data described](https://theonlyerrox-404.github.io/cve-writeups/2026/falcon-adecco-group/) | 23 Dec 2026 |
+| [CVE-2026-154967: YOOtheme Pro](https://theonlyerrox-404.github.io/cve-writeups/2026/CVE-2026-154967/) | 23 Dec 2026 |
+| [CVE-2026-139968: Six Apart Movable Type](https://theonlyerrox-404.github.io/cve-writeups/2026/CVE-2026-139968/) | 23 Dec 2026 |
 | [Brain Cipher lists DC Water and claims 616 GB incl. network maps and passwords](https://theonlyerrox-404.github.io/cve-writeups/2026/brain-cipher-dc-water/) | 22 Dec 2026 |
 | [Redwire lists US law firm Crowell & Moring and claims nearly 100,000 insurance dispute records](https://theonlyerrox-404.github.io/cve-writeups/2026/redwire-crowell-moring/) | 22 Dec 2026 |
 | [Redwire lists a UAE healthcare provider and claims 112 GB of website and enquiry data](https://theonlyerrox-404.github.io/cve-writeups/2026/redwire-uae-healthcare/) | 22 Dec 2026 |
 | [Spirals lists MediCard, a Philippine HMO owned by AIA, with a 28 December deadline](https://theonlyerrox-404.github.io/cve-writeups/2026/spirals-medicard/) | 22 Dec 2026 |
 | [CVE-2026-157312: Proxmox Virtual Environment](https://theonlyerrox-404.github.io/cve-writeups/2026/CVE-2026-157312/) | 22 Dec 2026 |
 | [CVE-2026-157298: Axigen Mail Server](https://theonlyerrox-404.github.io/cve-writeups/2026/CVE-2026-157298/) | 22 Dec 2026 |
-| [CVE-2026-142621: Grafana](https://theonlyerrox-404.github.io/cve-writeups/2026/CVE-2026-142621/) | 22 Dec 2026 |
-| [CVE-2026-135115: Samba](https://theonlyerrox-404.github.io/cve-writeups/2026/CVE-2026-135115/) | 22 Dec 2026 |
-| [Rhysida lists California tribal casino Running Creek and claims 1.2 TB incl. player IDs and tax forms](https://theonlyerrox-404.github.io/cve-writeups/2026/rhysida-running-creek-casino/) | 21 Dec 2026 |
 <!--writeups:end-->
 
 <sub>The count, the cubes and this list update automatically from the write-ups repo. <a href="https://theonlyerrox-404.github.io/cve-writeups/all/">See all write-ups</a></sub>
