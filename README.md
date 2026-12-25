@@ -36,7 +36,7 @@ platform  DeltaTI, self-hosted
 
 #### Latest write-ups
 
-**<!--count-->65<!--/count-->** published since December 2026. One cube is one write-up.
+**<!--count-->68<!--/count-->** published since December 2026. One cube is one write-up.
 
 <a href="https://theonlyerrox-404.github.io/cve-writeups/all/">
 <picture>
@@ -50,16 +50,16 @@ platform  DeltaTI, self-hosted
 <!--writeups:start-->
 | **Write-up** | **Published** |
 |---|---|
+| [Nine backdoored AdalFlow releases on PyPI steal AI, cloud and code keys when the package is imported](https://theonlyerrox-404.github.io/cve-writeups/2026/adalflow-pypi-supply-chain/) | 24 Dec 2026 |
 | [LockBit 5.0 lists the West African Development Bank and claims 257 GB of files](https://theonlyerrox-404.github.io/cve-writeups/2026/lockbit5-boad/) | 24 Dec 2026 |
+| [CVE-2026-159562: Argo CD](https://theonlyerrox-404.github.io/cve-writeups/2026/CVE-2026-159562/) | 24 Dec 2026 |
 | [CVE-2026-159194: Forgejo](https://theonlyerrox-404.github.io/cve-writeups/2026/CVE-2026-159194/) | 24 Dec 2026 |
+| [CVE-2026-128955: Dell System Update](https://theonlyerrox-404.github.io/cve-writeups/2026/CVE-2026-128955/) | 24 Dec 2026 |
 | [Falcon lists Swiss staffing company Adecco Group with a 26 December deadline and no data described](https://theonlyerrox-404.github.io/cve-writeups/2026/falcon-adecco-group/) | 23 Dec 2026 |
 | [Interlock lists a hospitality group in Jordan and claims customer, supplier and employee data](https://theonlyerrox-404.github.io/cve-writeups/2026/interlock-jordan-hospitality-group/) | 23 Dec 2026 |
 | [New group Ivy Glimmer lists German snack maker Intersnack and claims 3 TB with a 31 December deadline](https://theonlyerrox-404.github.io/cve-writeups/2026/ivy-glimmer-intersnack/) | 23 Dec 2026 |
 | [New group Paradox lists Apollo Global Management and claims 160 GB](https://theonlyerrox-404.github.io/cve-writeups/2026/paradox-apollo-global-management/) | 23 Dec 2026 |
 | [CVE-2026-154967: YOOtheme Pro](https://theonlyerrox-404.github.io/cve-writeups/2026/CVE-2026-154967/) | 23 Dec 2026 |
-| [CVE-2026-139968: Six Apart Movable Type](https://theonlyerrox-404.github.io/cve-writeups/2026/CVE-2026-139968/) | 23 Dec 2026 |
-| [Brain Cipher lists DC Water and claims 616 GB incl. network maps and passwords](https://theonlyerrox-404.github.io/cve-writeups/2026/brain-cipher-dc-water/) | 22 Dec 2026 |
-| [Redwire lists US law firm Crowell & Moring and claims nearly 100,000 insurance dispute records](https://theonlyerrox-404.github.io/cve-writeups/2026/redwire-crowell-moring/) | 22 Dec 2026 |
 <!--writeups:end-->
 
 <sub>The count, the cubes and this list update automatically from the write-ups repo. <a href="https://theonlyerrox-404.github.io/cve-writeups/all/">See all write-ups</a></sub>
