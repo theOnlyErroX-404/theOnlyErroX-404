@@ -36,7 +36,7 @@ platform  DeltaTI, self-hosted
 
 #### Latest write-ups
 
-**<!--count-->75<!--/count-->** published since December 2026. One cube is one write-up.
+**<!--count-->78<!--/count-->** published since December 2026. One cube is one write-up.
 
 <a href="https://theonlyerrox-404.github.io/cve-writeups/all/">
 <picture>
@@ -50,6 +50,9 @@ platform  DeltaTI, self-hosted
 <!--writeups:start-->
 | **Write-up** | **Published** |
 |---|---|
+| [Everest lists Bermuda insurer Hamilton and says nothing about the data](https://theonlyerrox-404.github.io/cve-writeups/2026/everest-hamilton-insurance-group/) | 26 Dec 2026 |
+| [LockBit 5.0 lists a Turkish vendor of hospital software and names no data](https://theonlyerrox-404.github.io/cve-writeups/2026/lockbit5-turkey-hospital-software/) | 26 Dec 2026 |
+| [Sanguis asks 150,000 dollars for Roland Berger data that it calls largely public](https://theonlyerrox-404.github.io/cve-writeups/2026/sanguis-roland-berger/) | 26 Dec 2026 |
 | [A fake copy of the requests library on PyPI opens Windows computers to remote control when it is imported](https://theonlyerrox-404.github.io/cve-writeups/2026/swiftfetch-pypi-malware/) | 25 Dec 2026 |
 | [The Cabal lists US cable company Comcast with a 422 MB sample and does not say what data it holds](https://theonlyerrox-404.github.io/cve-writeups/2026/thecabal-comcast/) | 25 Dec 2026 |
 | [WhiteArmor lists US freight railroad CSX, claims 180,154 rows of staff, visitor and vendor data and asks for $2 million](https://theonlyerrox-404.github.io/cve-writeups/2026/whitearmor-csx/) | 25 Dec 2026 |
@@ -57,9 +60,6 @@ platform  DeltaTI, self-hosted
 | [CVE-2026-113346: NEC UNIVERGE SV9100 UC Suite](https://theonlyerrox-404.github.io/cve-writeups/2026/CVE-2026-113346/) | 25 Dec 2026 |
 | [Nine backdoored AdalFlow releases on PyPI steal AI, cloud and code keys when the package is imported](https://theonlyerrox-404.github.io/cve-writeups/2026/adalflow-pypi-supply-chain/) | 24 Dec 2026 |
 | [LockBit 5.0 lists the West African Development Bank and claims 257 GB of files](https://theonlyerrox-404.github.io/cve-writeups/2026/lockbit5-boad/) | 24 Dec 2026 |
-| [CVE-2026-159562: Argo CD](https://theonlyerrox-404.github.io/cve-writeups/2026/CVE-2026-159562/) | 24 Dec 2026 |
-| [CVE-2026-159194: Forgejo](https://theonlyerrox-404.github.io/cve-writeups/2026/CVE-2026-159194/) | 24 Dec 2026 |
-| [CVE-2026-128955: Dell System Update](https://theonlyerrox-404.github.io/cve-writeups/2026/CVE-2026-128955/) | 24 Dec 2026 |
 <!--writeups:end-->
 
 <sub>The count, the cubes and this list update automatically from the write-ups repo. <a href="https://theonlyerrox-404.github.io/cve-writeups/all/">See all write-ups</a></sub>
