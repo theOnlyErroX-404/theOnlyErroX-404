@@ -15,7 +15,7 @@ from update_writeups import CVE, meta
 LOOP = 24                       # seconds for one slow camera swing
 STEPS = 24                      # sampled camera positions per loop
 TILT = math.radians(30)
-MAX_STACK = 12
+MAX_STACK = 20
 GAP = 1.5
 FONT = "ui-monospace,SFMono-Regular,Menlo,Consolas,monospace"
 SIZES = {"": (1200, 28, 20), "-phone": (720, 14, 26)}  # width, days, text size

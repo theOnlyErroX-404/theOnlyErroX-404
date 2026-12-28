@@ -50,16 +50,16 @@ platform  DeltaTI, self-hosted
 <!--writeups:start-->
 | **Write-up** | **Published** |
 |---|---|
-| [CVE-2026-149118: Apache ActiveMQ Classic](https://theonlyerrox-404.github.io/cve-writeups/2026/CVE-2026-149118/) | 27 Dec 2026 |
-| [CVE-2026-113878: Apache MINA SSHD](https://theonlyerrox-404.github.io/cve-writeups/2026/CVE-2026-113878/) | 27 Dec 2026 |
-| [24 packages on PyPI and npm advertise a payment gateway under the name Heleket](https://theonlyerrox-404.github.io/cve-writeups/2026/heleket-package-phishing/) | 26 Dec 2026 |
+| [CVE-2026-149118: Apache ActiveMQ Classic](https://theonlyerrox-404.github.io/cve-writeups/2026/CVE-2026-149118/) | 28 Dec 2026 |
+| [CVE-2026-113878: Apache MINA SSHD](https://theonlyerrox-404.github.io/cve-writeups/2026/CVE-2026-113878/) | 28 Dec 2026 |
+| [24 packages on PyPI and npm advertise a payment gateway under the name Heleket](https://theonlyerrox-404.github.io/cve-writeups/2026/heleket-package-phishing/) | 28 Dec 2026 |
+| [Qilin lists a Turkish holding company and states no data, size or deadline](https://theonlyerrox-404.github.io/cve-writeups/2026/qilin-turkey-holding/) | 27 Dec 2026 |
+| [Redwire lists US health insurers Blue KC and Blue Cross Blue Shield of North Dakota with a 28 December deadline](https://theonlyerrox-404.github.io/cve-writeups/2026/redwire-blue-kc-bcbs-north-dakota/) | 27 Dec 2026 |
+| [WhiteArmor lists chemicals company LyondellBasell, claims 150 GB from an HR document system and asks for $5 million](https://theonlyerrox-404.github.io/cve-writeups/2026/whitearmor-lyondellbasell/) | 27 Dec 2026 |
+| [CVE-2026-160417: xmlseclibs (robrichards/xmlseclibs)](https://theonlyerrox-404.github.io/cve-writeups/2026/CVE-2026-160417/) | 27 Dec 2026 |
+| [CVE-2026-156692: EasyDiscuss for Joomla](https://theonlyerrox-404.github.io/cve-writeups/2026/CVE-2026-156692/) | 27 Dec 2026 |
+| [Obsoft lists a UAE real estate company, claims 1.34 TB and now marks the entry as a leak](https://theonlyerrox-404.github.io/cve-writeups/2026/obsoft-uae-real-estate/) | 27 Dec 2026 |
 | [Everest lists Bermuda insurer Hamilton and says nothing about the data](https://theonlyerrox-404.github.io/cve-writeups/2026/everest-hamilton-insurance-group/) | 26 Dec 2026 |
-| [LockBit 5.0 lists a Turkish vendor of hospital software and names no data](https://theonlyerrox-404.github.io/cve-writeups/2026/lockbit5-turkey-hospital-software/) | 26 Dec 2026 |
-| [Qilin lists a Turkish holding company and states no data, size or deadline](https://theonlyerrox-404.github.io/cve-writeups/2026/qilin-turkey-holding/) | 26 Dec 2026 |
-| [Redwire lists US health insurers Blue KC and Blue Cross Blue Shield of North Dakota with a 28 December deadline](https://theonlyerrox-404.github.io/cve-writeups/2026/redwire-blue-kc-bcbs-north-dakota/) | 26 Dec 2026 |
-| [Sanguis asks 150,000 dollars for Roland Berger data that it calls largely public](https://theonlyerrox-404.github.io/cve-writeups/2026/sanguis-roland-berger/) | 26 Dec 2026 |
-| [WhiteArmor lists chemicals company LyondellBasell, claims 150 GB from an HR document system and asks for $5 million](https://theonlyerrox-404.github.io/cve-writeups/2026/whitearmor-lyondellbasell/) | 26 Dec 2026 |
-| [CVE-2026-160417: xmlseclibs (robrichards/xmlseclibs)](https://theonlyerrox-404.github.io/cve-writeups/2026/CVE-2026-160417/) | 26 Dec 2026 |
 <!--writeups:end-->
 
 <sub>The count, the cubes and this list update automatically from the write-ups repo. <a href="https://theonlyerrox-404.github.io/cve-writeups/all/">See all write-ups</a></sub>
