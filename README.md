@@ -28,8 +28,10 @@ platform  DeltaTI, self-hosted
 
 | | |
 |---|---|
-| **Writing** | [CVE write-ups](https://theonlyerrox-404.github.io/cve-writeups/): root cause, attack chain, detection and fix for new CVEs and ransomware claims. |
+| **Writing** | [CVE write-ups](https://theonlyerrox-404.github.io/cve-writeups/): attack chain, detection, what to do and the risk decision for new CVEs, extortion claims, malware and other active threats. |
 | **Building** | **DeltaTI**: a self-hosted threat intelligence platform with STIX 2.1, TAXII 2.1 and 15+ OSINT feeds. |
+| **Mapping** | [Threat to Control](https://github.com/theOnlyErroX-404/T2C): reads a threat report, finds the ATT&CK techniques in it and links them to NIST 800-53 controls in an Excel risk register for an analyst to check. |
+| **Collecting** | [threat-radar](https://github.com/theOnlyErroX-404/threat-radar): a single-file collector that reads 31 public sources and prints what is new in a time window. |
 | **Practicing** | [ISO/IEC 27001:2022](https://github.com/theOnlyErroX-404/GRC): a practice ISMS for a fictional company. |
 | **Publishing** | *From Threat Intelligence to Cyber Risk Decisions* (Ed. 1.1): from CTI to ATT&CK, risk scenarios and ISO 27001 and NIST CSF controls. |
 | **Researching** | Co-author of an IEEE 3SCEA 2026 paper on DeltaTI. *DELTA-AI*, on ML threat classification, is a manuscript in preparation. |
