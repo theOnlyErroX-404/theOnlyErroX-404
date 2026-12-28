@@ -36,7 +36,7 @@ platform  DeltaTI, self-hosted
 
 #### Latest write-ups
 
-**<!--count-->87<!--/count-->** published since December 2026. One cube is one write-up.
+**<!--count-->89<!--/count-->** published since December 2026. One cube is one write-up.
 
 <a href="https://theonlyerrox-404.github.io/cve-writeups/all/">
 <picture>
@@ -50,6 +50,8 @@ platform  DeltaTI, self-hosted
 <!--writeups:start-->
 | **Write-up** | **Published** |
 |---|---|
+| [CVE-2026-145722: Systancia CyberElements Gate and Cleanroom](https://theonlyerrox-404.github.io/cve-writeups/2026/CVE-2026-145722/) | 28 Dec 2026 |
+| [New group Wasp lists 16 organizations at once](https://theonlyerrox-404.github.io/cve-writeups/2026/wasp-first-sixteen-claims/) | 28 Dec 2026 |
 | [CVE-2026-149118: Apache ActiveMQ Classic](https://theonlyerrox-404.github.io/cve-writeups/2026/CVE-2026-149118/) | 28 Dec 2026 |
 | [CVE-2026-113878: Apache MINA SSHD](https://theonlyerrox-404.github.io/cve-writeups/2026/CVE-2026-113878/) | 28 Dec 2026 |
 | [24 packages on PyPI and npm advertise a payment gateway under the name Heleket](https://theonlyerrox-404.github.io/cve-writeups/2026/heleket-package-phishing/) | 28 Dec 2026 |
@@ -58,8 +60,6 @@ platform  DeltaTI, self-hosted
 | [WhiteArmor lists chemicals company LyondellBasell, claims 150 GB from an HR document system and asks for $5 million](https://theonlyerrox-404.github.io/cve-writeups/2026/whitearmor-lyondellbasell/) | 27 Dec 2026 |
 | [CVE-2026-160417: xmlseclibs (robrichards/xmlseclibs)](https://theonlyerrox-404.github.io/cve-writeups/2026/CVE-2026-160417/) | 27 Dec 2026 |
 | [CVE-2026-156692: EasyDiscuss for Joomla](https://theonlyerrox-404.github.io/cve-writeups/2026/CVE-2026-156692/) | 27 Dec 2026 |
-| [Obsoft lists a UAE real estate company, claims 1.34 TB and now marks the entry as a leak](https://theonlyerrox-404.github.io/cve-writeups/2026/obsoft-uae-real-estate/) | 27 Dec 2026 |
-| [Everest lists Bermuda insurer Hamilton and says nothing about the data](https://theonlyerrox-404.github.io/cve-writeups/2026/everest-hamilton-insurance-group/) | 26 Dec 2026 |
 <!--writeups:end-->
 
 <sub>The count, the cubes and this list update automatically from the write-ups repo. <a href="https://theonlyerrox-404.github.io/cve-writeups/all/">See all write-ups</a></sub>
