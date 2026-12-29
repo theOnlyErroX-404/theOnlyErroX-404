@@ -38,7 +38,7 @@ platform  DeltaTI, self-hosted
 
 #### Latest write-ups
 
-**<!--count-->92<!--/count-->** published since December 2026. One cube is one write-up.
+**<!--count-->95<!--/count-->** published since December 2026. One cube is one write-up.
 
 <a href="https://theonlyerrox-404.github.io/cve-writeups/all/">
 <picture>
@@ -52,6 +52,9 @@ platform  DeltaTI, self-hosted
 <!--writeups:start-->
 | **Write-up** | **Published** |
 |---|---|
+| [Falcon lists pet retailer Chewy, claims customer and employee data and sets a 3 January deadline](https://theonlyerrox-404.github.io/cve-writeups/2026/falcon-chewy/) | 29 Dec 2026 |
+| [New group Paradox lists KKR with 144.54 GB claimed and a deadline on 31 December](https://theonlyerrox-404.github.io/cve-writeups/2026/paradox-kkr/) | 29 Dec 2026 |
+| [The Gentlemen lists AMD, TSMC, IBM and five others in 25 minutes without describing any data](https://theonlyerrox-404.github.io/cve-writeups/2026/thegentlemen-chip-technology-wave/) | 29 Dec 2026 |
 | [CVE-2026-161179: OpenSSH](https://theonlyerrox-404.github.io/cve-writeups/2026/CVE-2026-161179/) | 29 Dec 2026 |
 | [CVE-2026-160357: Hitachi Content Platform (HCP)](https://theonlyerrox-404.github.io/cve-writeups/2026/CVE-2026-160357/) | 29 Dec 2026 |
 | [CVE-2026-155261: Rocket Terminal Emulator Web Edition (RTE Web)](https://theonlyerrox-404.github.io/cve-writeups/2026/CVE-2026-155261/) | 29 Dec 2026 |
@@ -59,9 +62,6 @@ platform  DeltaTI, self-hosted
 | [New group Wasp lists 16 organizations at once](https://theonlyerrox-404.github.io/cve-writeups/2026/wasp-first-sixteen-claims/) | 28 Dec 2026 |
 | [CVE-2026-149118: Apache ActiveMQ Classic](https://theonlyerrox-404.github.io/cve-writeups/2026/CVE-2026-149118/) | 28 Dec 2026 |
 | [CVE-2026-113878: Apache MINA SSHD](https://theonlyerrox-404.github.io/cve-writeups/2026/CVE-2026-113878/) | 28 Dec 2026 |
-| [24 packages on PyPI and npm advertise a payment gateway under the name Heleket](https://theonlyerrox-404.github.io/cve-writeups/2026/heleket-package-phishing/) | 28 Dec 2026 |
-| [Qilin lists a Turkish holding company and states no data, size or deadline](https://theonlyerrox-404.github.io/cve-writeups/2026/qilin-turkey-holding/) | 27 Dec 2026 |
-| [Redwire lists US health insurers Blue KC and Blue Cross Blue Shield of North Dakota with a 28 December deadline](https://theonlyerrox-404.github.io/cve-writeups/2026/redwire-blue-kc-bcbs-north-dakota/) | 27 Dec 2026 |
 <!--writeups:end-->
 
 <sub>The count, the cubes and this list update automatically from the write-ups repo. <a href="https://theonlyerrox-404.github.io/cve-writeups/all/">See all write-ups</a></sub>
