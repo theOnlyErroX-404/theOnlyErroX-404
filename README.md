@@ -38,7 +38,7 @@ platform  DeltaTI, self-hosted
 
 #### Latest write-ups
 
-**<!--count-->106<!--/count-->** published since December 2026. One cube is one write-up.
+**<!--count-->110<!--/count-->** published since December 2026. One cube is one write-up.
 
 <a href="https://theonlyerrox-404.github.io/cve-writeups/all/">
 <picture>
@@ -52,16 +52,16 @@ platform  DeltaTI, self-hosted
 <!--writeups:start-->
 | **Write-up** | **Published** |
 |---|---|
+| [Brain Cipher lists TDK and claims 315 GB from its European offices, incl. payroll and customer prices](https://theonlyerrox-404.github.io/cve-writeups/2026/brain-cipher-tdk/) | 31 Dec 2026 |
+| [Water utility ESKİ in Eskişehir reports a ransomware attack that stopped its machines for loading water credit](https://theonlyerrox-404.github.io/cve-writeups/2026/eski-eskisehir-water-ransomware/) | 31 Dec 2026 |
+| [New group CuckLeaks publishes a file it says is Sotheby's client database](https://theonlyerrox-404.github.io/cve-writeups/2026/cuckleaks-sothebys/) | 31 Dec 2026 |
+| [Foundation reports 38 days of access to its scholarship system](https://theonlyerrox-404.github.io/cve-writeups/2026/turkiye-diyanet-vakfi-data-breach/) | 31 Dec 2026 |
 | [CVE-2026-162399: resource-agents (redis agent for Pacemaker clusters)](https://theonlyerrox-404.github.io/cve-writeups/2026/CVE-2026-162399/) | 31 Dec 2026 |
 | [CVE-2026-160458: Cinc Server and Progress Chef Infra Server (oc-id)](https://theonlyerrox-404.github.io/cve-writeups/2026/CVE-2026-160458/) | 31 Dec 2026 |
 | [CVE-2026-149566: VMware vCenter](https://theonlyerrox-404.github.io/cve-writeups/2026/CVE-2026-149566/) | 31 Dec 2026 |
 | [Climax Inc lists Fujifilm and claims 17.5 GB](https://theonlyerrox-404.github.io/cve-writeups/2026/climax-fujifilm/) | 30 Dec 2026 |
 | [N0n lists Blue Cross Blue Shield plans in five US states](https://theonlyerrox-404.github.io/cve-writeups/2026/n0n-five-blue-cross-plans/) | 30 Dec 2026 |
 | [New group Red John lists Sanofi, AstraZeneca, Takeda, Chiesi, Profex and four hidden names](https://theonlyerrox-404.github.io/cve-writeups/2026/red-john-first-nine-claims/) | 30 Dec 2026 |
-| [M3rx lists a hotel and resort company in Egypt and claims 512 GB without saying what it holds](https://theonlyerrox-404.github.io/cve-writeups/2026/m3rx-egypt-hotel-company/) | 30 Dec 2026 |
-| [CVE-2026-161908: XWiki Platform (Notifications Application)](https://theonlyerrox-404.github.io/cve-writeups/2026/CVE-2026-161908/) | 30 Dec 2026 |
-| [CVE-2026-113588: REDCap (Research Electronic Data Capture)](https://theonlyerrox-404.github.io/cve-writeups/2026/CVE-2026-113588/) | 30 Dec 2026 |
-| [CVE-2026-52728: GenericObject plugin for GLPI, and GLPI itself](https://theonlyerrox-404.github.io/cve-writeups/2026/CVE-2026-52728/) | 30 Dec 2026 |
 <!--writeups:end-->
 
 <sub>The count, the cubes and this list update automatically from the write-ups repo. <a href="https://theonlyerrox-404.github.io/cve-writeups/all/">See all write-ups</a></sub>
