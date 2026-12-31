@@ -38,7 +38,7 @@ platform  DeltaTI, self-hosted
 
 #### Latest write-ups
 
-**<!--count-->103<!--/count-->** published since December 2026. One cube is one write-up.
+**<!--count-->106<!--/count-->** published since December 2026. One cube is one write-up.
 
 <a href="https://theonlyerrox-404.github.io/cve-writeups/all/">
 <picture>
@@ -52,6 +52,9 @@ platform  DeltaTI, self-hosted
 <!--writeups:start-->
 | **Write-up** | **Published** |
 |---|---|
+| [CVE-2026-162399: resource-agents (redis agent for Pacemaker clusters)](https://theonlyerrox-404.github.io/cve-writeups/2026/CVE-2026-162399/) | 31 Dec 2026 |
+| [CVE-2026-160458: Cinc Server and Progress Chef Infra Server (oc-id)](https://theonlyerrox-404.github.io/cve-writeups/2026/CVE-2026-160458/) | 31 Dec 2026 |
+| [CVE-2026-149566: VMware vCenter](https://theonlyerrox-404.github.io/cve-writeups/2026/CVE-2026-149566/) | 31 Dec 2026 |
 | [Climax Inc lists Fujifilm and claims 17.5 GB](https://theonlyerrox-404.github.io/cve-writeups/2026/climax-fujifilm/) | 30 Dec 2026 |
 | [N0n lists Blue Cross Blue Shield plans in five US states](https://theonlyerrox-404.github.io/cve-writeups/2026/n0n-five-blue-cross-plans/) | 30 Dec 2026 |
 | [New group Red John lists Sanofi, AstraZeneca, Takeda, Chiesi, Profex and four hidden names](https://theonlyerrox-404.github.io/cve-writeups/2026/red-john-first-nine-claims/) | 30 Dec 2026 |
@@ -59,9 +62,6 @@ platform  DeltaTI, self-hosted
 | [CVE-2026-161908: XWiki Platform (Notifications Application)](https://theonlyerrox-404.github.io/cve-writeups/2026/CVE-2026-161908/) | 30 Dec 2026 |
 | [CVE-2026-113588: REDCap (Research Electronic Data Capture)](https://theonlyerrox-404.github.io/cve-writeups/2026/CVE-2026-113588/) | 30 Dec 2026 |
 | [CVE-2026-52728: GenericObject plugin for GLPI, and GLPI itself](https://theonlyerrox-404.github.io/cve-writeups/2026/CVE-2026-52728/) | 30 Dec 2026 |
-| [CVE-2026-149358: CAREL boss supervisors (boss, boss one, boss micro, boss mini)](https://theonlyerrox-404.github.io/cve-writeups/2026/CVE-2026-149358/) | 30 Dec 2026 |
-| [Falcon lists pet retailer Chewy, claims customer and employee data and sets a 3 January deadline](https://theonlyerrox-404.github.io/cve-writeups/2026/falcon-chewy/) | 29 Dec 2026 |
-| [New group Paradox lists KKR with 144.54 GB claimed and a deadline on 31 December](https://theonlyerrox-404.github.io/cve-writeups/2026/paradox-kkr/) | 29 Dec 2026 |
 <!--writeups:end-->
 
 <sub>The count, the cubes and this list update automatically from the write-ups repo. <a href="https://theonlyerrox-404.github.io/cve-writeups/all/">See all write-ups</a></sub>
