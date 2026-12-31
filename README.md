@@ -34,7 +34,7 @@ platform  DeltaTI, self-hosted
 | **Collecting** | [threat-radar](https://github.com/theOnlyErroX-404/threat-radar): a single-file collector that reads 31 public sources and prints what is new in a time window. |
 | **Practicing** | [ISO/IEC 27001:2022](https://github.com/theOnlyErroX-404/GRC): a practice ISMS for a fictional company. |
 | **Publishing** | *From Threat Intelligence to Cyber Risk Decisions* (Ed. 1.1): from CTI to ATT&CK, risk scenarios and ISO 27001 and NIST CSF controls. |
-| **Researching** | Co-author of an IEEE 3SCEA 2026 paper on DeltaTI. *DELTA-AI*, on ML threat classification, is a manuscript in preparation. |
+| **Researching** | Co-author of an IEEE 3SCEA 2026 paper on DeltaTI. |
 
 #### Latest write-ups
 
