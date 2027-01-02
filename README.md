@@ -38,7 +38,7 @@ platform  DeltaTI, self-hosted
 
 #### Latest write-ups
 
-**<!--count-->119<!--/count-->** published since December 2026. One cube is one write-up.
+**<!--count-->122<!--/count-->** published since December 2026. One cube is one write-up.
 
 <a href="https://theonlyerrox-404.github.io/cve-writeups/all/">
 <picture>
@@ -52,16 +52,16 @@ platform  DeltaTI, self-hosted
 <!--writeups:start-->
 | **Write-up** | **Published** |
 |---|---|
+| [WhiteArmor lists US home builder Clayton Homes and claims records of 15,444 employees](https://theonlyerrox-404.github.io/cve-writeups/2026/whitearmor-clayton-homes/) | 2 Jan 2027 |
+| [WhiteArmor lists tax software provider Sovos and claims 26.5 million tax and insurance records](https://theonlyerrox-404.github.io/cve-writeups/2026/whitearmor-sovos/) | 2 Jan 2027 |
 | [CVE-2026-163772: 18 archive tools and file managers, among them PowerISO, UltraISO, Files and Double Commander](https://theonlyerrox-404.github.io/cve-writeups/2026/CVE-2026-163772/) | 2 Jan 2027 |
 | [CVE-2026-158615: HAProxy](https://theonlyerrox-404.github.io/cve-writeups/2026/CVE-2026-158615/) | 2 Jan 2027 |
 | [CVE-2026-156503: TranslatePress (WordPress plugin)](https://theonlyerrox-404.github.io/cve-writeups/2026/CVE-2026-156503/) | 2 Jan 2027 |
+| [Eight Turkish online stores report the same flaw in their order service](https://theonlyerrox-404.github.io/cve-writeups/2026/turkish-stores-order-api-breach/) | 2 Jan 2027 |
 | [Egyptian news site Youm7 confirms that intruders published a forged statement on its website](https://theonlyerrox-404.github.io/cve-writeups/2026/youm7-website-hack/) | 1 Jan 2027 |
 | [CVE-2026-163740: Dolibarr ERP CRM](https://theonlyerrox-404.github.io/cve-writeups/2026/CVE-2026-163740/) | 1 Jan 2027 |
 | [Encore intercepts the traffic of AI coding tools on Windows, hides instructions in project files and gives its operator remote control](https://theonlyerrox-404.github.io/cve-writeups/2026/encore-ai-coding-malware/) | 1 Jan 2027 |
 | [New group Blackledger lists Rogers, ShopWeDo, Dachser, CEVA and Easyship](https://theonlyerrox-404.github.io/cve-writeups/2026/blackledger-first-five-claims/) | 1 Jan 2027 |
-| [WhiteArmor lists medical technology company Stryker, claims records of intensive care devices and asks for $15 million](https://theonlyerrox-404.github.io/cve-writeups/2026/whitearmor-stryker/) | 1 Jan 2027 |
-| [CVE-2026-163604: Craft CMS (GraphQL API)](https://theonlyerrox-404.github.io/cve-writeups/2026/CVE-2026-163604/) | 1 Jan 2027 |
-| [Brain Cipher lists TDK and claims 315 GB from its European offices, incl. payroll and customer prices](https://theonlyerrox-404.github.io/cve-writeups/2026/brain-cipher-tdk/) | 31 Dec 2026 |
 <!--writeups:end-->
 
 <sub>The count, the cubes and this list update automatically from the write-ups repo. <a href="https://theonlyerrox-404.github.io/cve-writeups/all/">See all write-ups</a></sub>
